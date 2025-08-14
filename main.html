@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boulangerie Élégance Bio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  
+
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+    }
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1589987607627-305812b4c5de');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      background: rgba(0,0,0,0.5);
+      padding: 1rem;
+      border-radius: 0;
+    }
+    .btn-custom {
+      border-radius: 0 !important;
+    }
+    .navbar {
+  z-index: 10;
+  position: relative;
+}
+
+.nav-link {
+  color: white !important;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-light bg-white border-bottom shadow-sm py-3">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+  
+      <!-- Colonne gauche : bouton burger -->
+      <div class="dropdown">
+        <button class="btn border-0" type="button" id="burgerMenu" data-bs-toggle="dropdown" aria-expanded="false">
+          <i class="bi bi-list fs-2 text-dark"></i>
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="burgerMenu">
+          <li><a class="dropdown-item" href="index.html">Avis</a></li>
+          <li><a class="dropdown-item" href="menu.html">Menu</a></li>
+          <li><a class="dropdown-item" href="order.html">Commander</a></li>
+          <li><a class="dropdown-item" href="about.html">À propos</a></li>
+          <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+          <li><a class="dropdown-item" href="login.html">Connexion</a></li>
+        </ul>
+      </div>
+  
+      <!-- Logo centré -->
+      <div class="text-center position-absolute start-50 translate-middle-x">
+        <div class="fw-bold" style="font-size: 1.2rem; font-family: 'Playfair Display', serif;">COLBERT</div>
+        <div style="font-size: 1rem; color: #b19570; font-family: 'Playfair Display', serif;">Au Petit Four</div>
+      </div>
+  
+      <!-- Icônes à droite -->
+      <div class="d-flex align-items-center">
+        <a href="login.html" class="me-3 text-dark"><i class="bi bi-person fs-5"></i></a>
+        <a href="cart.html" class="text-dark position-relative">
+          <i class="bi bi-bag fs-5"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning text-dark" style="font-size: 0.6rem;">
+            0
+          </span>
+        </a>
+      </div>
+  
+    </div>
+  </nav>
+  
+  
+
+    <!-- Menu en mode large -->
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+        <li class="nav-item"><a class="nav-link text-dark" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="order.html">Commander</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="about.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="container-fluid">
+      <div style="position: relative;">
+        <img src="pagedac.jpg" alt="Présentation entreprise" style="width: 100%; height: auto;">
+        <div style="position: absolute; top:50% ; left: 50%; transform: translate(-50%, -50%);
+                    color: white;  text-shadow: 1px 1px 3px black; text-align: center;">
+      <h1 class="fw-bold">L’excellence du bio à chaque bouchée</h1>
+      <div class="mt-4">
+        <a href="order.html" class="btn btn-outline-light btn-lg me-3 btn-custom">Commander maintenant</a>
+        <a href="menu.html" class="btn btn-light btn-lg btn-custom">Voir le menu</a>
+      </div>
+    </div>
+    </div>
+  </div>
+  </div>
+<!-- Footer -->
+<footer style="background-color: #1e1e1e; color: white; padding: 40px 20px; position: relative; z-index: 10;">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+    
+    <div style="flex: 1; min-width: 250px; margin-bottom: 20px;">
+      <p style="margin-bottom: 8px;">Commandez en ligne ou venez nous rendre visite !</p>
+    </div>
+
+    <div style="flex: 1; min-width: 250px; margin-bottom: 20px;">
+      <p style="margin-bottom: 8px;"><strong>Inscription</strong></p>
+      <p style="margin-bottom: 8px;"><strong>Contact</strong></p>
+    </div>
+
+    <div style="flex: 1; min-width: 250px; margin-bottom: 20px;">
+      <p style="margin-bottom: 8px;">
+        📧 <a href="mailto:contact@COLBERT.fr" style="color: white; text-decoration: none;">contact@COLBERT.fr</a>
+      </p>
+      <p style="margin-bottom: 8px;">
+        📞 <a href="tel:+33612345678" style="color: white; text-decoration: none;">+33 6 12 34 56 78</a>
+      </p>
+    </div>
+  </div>
+
+  <div style="text-align: center; margin-top: 30px; font-size: 14px;">
+    © 2025 Boulangerie COLBERT. Tous droits réservés.
+  </div>
+</footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
